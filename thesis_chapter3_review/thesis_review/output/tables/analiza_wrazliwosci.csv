@@ -1,0 +1,28 @@
+Okno [dni],Promień Sakoe-Chiba,Para surowców,Średnia odległość DTW,Średni lead-lag [dni],Std lead-lag
+40,5,Miedź vs Ropa WTI,25.905,0.057,1.482
+40,5,Ropa WTI vs Lit,27.368,-0.162,1.616
+40,5,Miedź vs Lit,23.46,0.268,1.364
+40,10,Miedź vs Ropa WTI,24.068,0.067,2.435
+40,10,Ropa WTI vs Lit,24.721,-0.296,3.112
+40,10,Miedź vs Lit,21.92,0.334,2.502
+40,15,Miedź vs Ropa WTI,23.664,0.149,3.186
+40,15,Ropa WTI vs Lit,23.96,-0.191,4.003
+40,15,Miedź vs Lit,21.351,0.082,3.294
+60,5,Miedź vs Ropa WTI,40.682,0.065,1.266
+60,5,Ropa WTI vs Lit,43.43,0.092,1.587
+60,5,Miedź vs Lit,34.794,0.187,1.364
+60,10,Miedź vs Ropa WTI,36.657,-0.003,2.404
+60,10,Ropa WTI vs Lit,38.193,0.199,2.975
+60,10,Miedź vs Lit,31.514,0.054,2.464
+60,15,Miedź vs Ropa WTI,34.956,-0.428,4.081
+60,15,Ropa WTI vs Lit,36.027,0.538,4.318
+60,15,Miedź vs Lit,30.207,-0.134,3.668
+90,5,Miedź vs Ropa WTI,64.735,0.249,1.258
+90,5,Ropa WTI vs Lit,71.561,0.087,1.485
+90,5,Miedź vs Lit,54.642,0.135,1.383
+90,10,Miedź vs Ropa WTI,57.268,0.291,2.781
+90,10,Ropa WTI vs Lit,61.578,0.121,3.062
+90,10,Miedź vs Lit,48.523,0.3,2.637
+90,15,Miedź vs Ropa WTI,53.115,0.372,4.485
+90,15,Ropa WTI vs Lit,56.59,0.539,4.458
+90,15,Miedź vs Lit,45.296,0.899,3.964

@@ -1,0 +1,4 @@
+Para surowców,Średnia odległość DTW,Odchylenie std. DTW,Średnie przesunięcie fazowe [dni],Kierunek (co wyprzedza)
+Miedź vs Ropa WTI,37.7808,2.9693,0.114,Synchroniczne (brak wyraźnego lidera)
+Ropa WTI vs Lit,37.6853,2.556,-0.141,Synchroniczne (brak wyraźnego lidera)
+Miedź vs Lit,36.7594,3.1507,-0.21,Synchroniczne (brak wyraźnego lidera)

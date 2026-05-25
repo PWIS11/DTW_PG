@@ -1,0 +1,23 @@
+# Zależności projektu – analiza DTW surowców (2019–2026)
+#
+# Wersje minimalne; projekt testowano na Pythonie 3.12.
+# Biblioteki fastdtw, tslearn i yfinance są OPCJONALNE – kod zawiera
+# w pełni samodzielną implementację DTW (czysty NumPy) oraz fallback
+# symulacji danych, gdy yfinance / sieć są niedostępne.
+
+# --- Rdzeń obliczeniowy (wymagane) ---
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+
+# --- Wizualizacja (wymagane) ---
+matplotlib>=3.7
+seaborn>=0.12
+
+# --- Opcjonalne: pobieranie danych rynkowych ---
+yfinance>=0.2.40
+
+# --- Opcjonalne: przyspieszone / referencyjne DTW ---
+fastdtw>=0.3.4
+tslearn>=0.6.3

@@ -1,0 +1,2 @@
+corr_price,corr_returns,days_unchanged,coverage,dtw_lag_mean,dtw_lag_yearly
+0.623,0.062,990,2019-01-02 – 2024-11-01,0.66,"{2019: -1.26, 2020: 4.11, 2021: -1.2, 2022: 1.17, 2023: 2.0, 2024: -1.28}"
